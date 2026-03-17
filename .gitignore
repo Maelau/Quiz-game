@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+npm-debug.log
+
+# Environnement
+.env
+.DS_Store
+
+# Fichiers temporaires
+*.log
+*.tmp
+*.swp
+
+# Backup
+*-ancien.js
+*-backup.js
+*.zip

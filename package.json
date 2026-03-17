@@ -1,0 +1,23 @@
+{
+  "name": "quiz-game",
+  "version": "1.0.0",
+  "description": "Quiz interactif en temps réel avec 11 fonctionnalités",
+  "main": "quiz-final.js",
+  "scripts": {
+    "start": "node quiz-final.js",
+    "dev": "node quiz-final.js"
+  },
+  "keywords": [
+    "quiz",
+    "education",
+    "realtime",
+    "pedagogie",
+    "tournoi",
+    "badges"
+  ],
+  "author": "maelau",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
